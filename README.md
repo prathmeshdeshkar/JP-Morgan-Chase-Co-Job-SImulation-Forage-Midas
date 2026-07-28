@@ -1,1 +1,2 @@
-# JP-Morgan-Chase-Co-Job-SImulation-Forage-Midas
+# Midas
+Project repo for the JPMC Advanced Software Engineering Forage program

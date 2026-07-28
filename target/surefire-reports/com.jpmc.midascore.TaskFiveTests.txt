@@ -1,0 +1,20 @@
+-------------------------------------------------------------------------------
+Test set: com.jpmc.midascore.TaskFiveTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 22.29 s <<< FAILURE! -- in com.jpmc.midascore.TaskFiveTests
+com.jpmc.midascore.TaskFiveTests.task_five_verifier -- Time elapsed: 5.360 s <<< ERROR!
+org.springframework.web.client.HttpClientErrorException$NotFound: 404 : "{"timestamp":"2026-07-28T06:34:36.985+00:00","status":404,"error":"Not Found","path":"/balance"}"
+	at org.springframework.web.client.HttpClientErrorException.create(HttpClientErrorException.java:112)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:183)
+	at org.springframework.web.client.DefaultResponseErrorHandler.handleError(DefaultResponseErrorHandler.java:137)
+	at org.springframework.web.client.ResponseErrorHandler.handleError(ResponseErrorHandler.java:63)
+	at org.springframework.web.client.RestTemplate.handleResponse(RestTemplate.java:942)
+	at org.springframework.web.client.RestTemplate.doExecute(RestTemplate.java:891)
+	at org.springframework.web.client.RestTemplate.execute(RestTemplate.java:790)
+	at org.springframework.web.client.RestTemplate.getForObject(RestTemplate.java:404)
+	at com.jpmc.midascore.BalanceQuerier.query(BalanceQuerier.java:18)
+	at com.jpmc.midascore.TaskFiveTests.task_five_verifier(TaskFiveTests.java:46)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
